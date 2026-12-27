@@ -1,8 +1,8 @@
 class WiresealVerify < Formula
   desc "Offline Ed25519 receipt and C2SP Merkle transparency verifier for Wireseal"
   homepage "https://wireseal.dev"
-  url "https://registry.npmjs.org/wireseal-verify/-/wireseal-verify-4.3.0.tgz"
-  sha256 "7eb63eab8d4f095ec211750e1f3177408b110fc0ed035f4542697632a2361884"
+  url "https://registry.npmjs.org/wireseal-verify/-/wireseal-verify-4.4.0.tgz"
+  sha256 "bff18055f65a557e78793f5e46ab000aa58813b2569b6104e325de5696c7ab53"
   license "Apache-2.0"
 
   depends_on "node"

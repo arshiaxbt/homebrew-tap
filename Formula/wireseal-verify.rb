@@ -1,8 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
 class WiresealVerify < Formula
-  desc "Offline Ed25519 receipt and C2SP Merkle transparency verifier for Wireseal"
+  desc "Verify Wireseal receipts and transparency proofs"
   homepage "https://wireseal.dev"
-  url "https://registry.npmjs.org/wireseal-verify/-/wireseal-verify-4.4.0.tgz"
-  sha256 "bff18055f65a557e78793f5e46ab000aa58813b2569b6104e325de5696c7ab53"
+  url "https://registry.npmjs.org/wireseal-verify/-/wireseal-verify-4.5.0.tgz"
+  version "4.5.0"
+  sha256 "e2adc3fa77bdd53fb5f219a1dff5dd5cc70fad8732db2fd4f9554e76d8ee154e"
   license "Apache-2.0"
 
   depends_on "node"
@@ -13,6 +15,6 @@ class WiresealVerify < Formula
   end
 
   test do
-    assert_match version.to_s, shell_output("#{bin}/wireseal-verify --version")
+    assert_equal version.to_s, shell_output("#{bin}/wireseal-verify --version").strip
   end
 end

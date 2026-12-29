@@ -1,8 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
 class Wireseal < Formula
-  desc "Zero-dependency CLI for Wireseal AI Gateway (Ed25519 receipts, IDE init, MCP bridge)"
+  desc "Configure and use the Wireseal AI gateway"
   homepage "https://wireseal.dev"
-  url "https://registry.npmjs.org/@wireseal/cli/-/cli-4.4.0.tgz"
-  sha256 "68a48080d504b239c1ea60538044b0a62d6a839987b6e96eafb6961c8f18e853"
+  url "https://registry.npmjs.org/@wireseal/cli/-/cli-4.5.0.tgz"
+  version "4.5.0"
+  sha256 "858e075a4c951f450809f634bba875cf91161f3f0f96668e20cd79783aad62da"
   license "Apache-2.0"
 
   depends_on "node"
@@ -13,6 +15,6 @@ class Wireseal < Formula
   end
 
   test do
-    assert_match version.to_s, shell_output("#{bin}/wireseal --version")
+    assert_equal version.to_s, shell_output("#{bin}/wireseal --version").strip
   end
 end

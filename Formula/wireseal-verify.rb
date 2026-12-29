@@ -2,9 +2,9 @@
 class WiresealVerify < Formula
   desc "Verify Wireseal receipts and transparency proofs"
   homepage "https://wireseal.dev"
-  url "https://registry.npmjs.org/wireseal-verify/-/wireseal-verify-4.5.1.tgz"
+  url "https://registry.npmjs.org/wireseal-verify/-/wireseal-verify-4.6.0.tgz"
   version "4.5.0"
-  sha256 "585b19bf1daf30ce5de6add3567098f04595c4ef89928dbeb4f3cedd4a9a18df"
+  sha256 "aaa61ac63f6e0c331587f3d5cf199d86521e2ca3547946e8f602f49e8206cb17"
   license "Apache-2.0"
 
   depends_on "node"

@@ -2,9 +2,9 @@
 class Wireseal < Formula
   desc "Configure and use the Wireseal AI gateway"
   homepage "https://wireseal.dev"
-  url "https://registry.npmjs.org/@wireseal/cli/-/cli-4.5.0.tgz"
+  url "https://registry.npmjs.org/@wireseal/cli/-/cli-4.5.1.tgz"
   version "4.5.0"
-  sha256 "858e075a4c951f450809f634bba875cf91161f3f0f96668e20cd79783aad62da"
+  sha256 "8d296b3f802e119d475040b705b970f4f561478b286ac227cc7cef0dad9b2a2d"
   license "Apache-2.0"
 
   depends_on "node"
